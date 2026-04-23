@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Essence | Gastronomía de Autor</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <div class="dev-banner">
+        Esta página sigue en elaboración. Detalles en perfeccionamiento, disculpe las molestias.
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <span class="logo">L'Essence</span>
+            <div class="nav-links">
+                <a href="#menu">Menú</a>
+                <a href="#reserva" class="reserva-pill">Reservar</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">Experiencia Gastronómica</span>
+            <h1>Sabor en su<br><span class="gradient-text">estado puro.</span></h1>
+            <p>Reserva tu mesa por WhatsApp y vive una noche inolvidable.</p>
+        </div>
+    </header>
+
+    <section id="menu" class="container mx-auto py-20">
+        <div class="section-header">
+            <h2>Nuestro Menú</h2>
+            <div class="filter-bar">
+                <button class="filter-chip active" data-cat="entrantes">Entrantes</button>
+                <button class="filter-chip" data-cat="principales">Principales</button>
+                <button class="filter-chip" data-cat="postres">Postres</button>
+            </div>
+        </div>
+        <div id="menu-grid" class="menu-grid"></div>
+    </section>
+
+    <section id="reserva" class="reserva-section">
+        <div class="reserva-card">
+            <div class="reserva-info">
+                <h2>Reserva Directa</h2>
+                <p>Al hacer clic, te redirigiremos a WhatsApp para confirmar tu mesa con nuestro personal.</p>
+                <div class="contact-detail">
+                    <span>Atención inmediata</span>
+                    <small>Lunes a Domingo • 13:00 a 23:00</small>
+                </div>
+            </div>
+            <form id="reserva-form" class="reserva-form">
+                <div class="input-group">
+                    <label>Tu Nombre</label>
+                    <input type="text" id="res-name" placeholder="Ej: Juan Pérez" required>
+                </div>
+                <div class="input-group">
+                    <label>Fecha de la Cita</label>
+                    <input type="date" id="res-date" required>
+                </div>
+                <div class="input-group">
+                    <label>Número de Personas</label>
+                    <select id="res-guests">
+                        <option value="1">1 Persona</option>
+                        <option value="2" selected>2 Personas</option>
+                        <option value="4">4 Personas</option>
+                        <option value="6">6 Personas</option>
+                        <option value="Más de 6">Más de 6</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">
+                    Enviar a WhatsApp
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 L'Essence Gastronomy. Sitio en desarrollo.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
